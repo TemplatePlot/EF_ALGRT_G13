@@ -301,16 +301,17 @@ def mostrar_laberinto(laberinto, camino): # Dibuja el laberinto, el camino se ma
 
 print("Bienvenido al resolvedor de laberintos.")
 CrearLaberinto(laberinto)
-print("================================================")
-print("Por favor, elija una opción:")
-print("================================================")
-print("1. Resolver el laberinto con BFS")
-print("2. Resolver el laberinto con DFS")
-print("3. Resolver el laberinto con A*")
-print("4. Resolver el laberinto con Backtracking")
-print("===============================================")
-op = int(input())
-
+op = 0
+while (op<1 or op>4):
+    print("================================================")
+    print("Por favor, elija una opción:")
+    print("================================================")
+    print("1. Resolver el laberinto con BFS")
+    print("2. Resolver el laberinto con DFS")
+    print("3. Resolver el laberinto con A*")
+    print("4. Resolver el laberinto con Backtracking")
+    print("===============================================")
+    op = int(input())
 match op:
     case 1:
         print("================================================")
