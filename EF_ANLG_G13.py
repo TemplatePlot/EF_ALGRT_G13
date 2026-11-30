@@ -78,7 +78,7 @@ if inicio is None or salida is None:
         print("El laberinto necesita un inicio (I) y una salida (S).")
         exit()
 
-def bfs(laberinto, inicio, salida): # HECHO POR PAULO
+def bfs(laberinto, inicio, salida):
     """
     BFS: explora el laberinto por "ondas" usando una COLA (primero en entrar,
     primero en salir).
@@ -142,7 +142,7 @@ def bfs(laberinto, inicio, salida): # HECHO POR PAULO
         "tiempo": time.perf_counter() - inicio_tiempo,
     }
 
-def backtracking(laberinto, fila, col, camino, visitados): ## Hecho por Christian
+def backtracking(laberinto, fila, col, camino, visitados): 
     """
     Backtracking: prueba caminos y retrocede cuando no hay salida.
     Devuelve True si encontró la salida, False si no.
@@ -179,7 +179,7 @@ def heuristica(nodo_actual, nodo_destino): # HECHO POR YOEL
     """Calcula la distancia Manhattan entre dos puntos como heurística para A*."""
     return abs(nodo_actual[0] - nodo_destino[0]) + abs(nodo_actual[1] - nodo_destino[1])
 
-def resolver_a_star(laberinto, inicio, salida): # HECHO POR YOEL
+def resolver_a_star(laberinto, inicio, salida): 
     """
     Resuelve el laberinto usando el algoritmo A* (A-Star).
     Utiliza f(n) = g(n) + h(n), donde:
@@ -247,7 +247,7 @@ def resolver_a_star(laberinto, inicio, salida): # HECHO POR YOEL
         "tiempo_ms": tiempo_total
     }
 
-def dfs(laberinto,inicio,salida): # HECHO POR FABIO
+def dfs(laberinto,inicio,salida):
     filas = len(laberinto)
     columnas = len(laberinto[0])
     pila = [inicio] # funciona con append y pop
